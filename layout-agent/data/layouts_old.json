@@ -1,0 +1,1166 @@
+{
+  "layouts": [
+    {
+      "id": "d383559669de",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/components",
+      "title": "Section & Component Examples",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.702299"
+    },
+    {
+      "id": "73833a97adaa",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/library",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.704567"
+    },
+    {
+      "id": "d4db2abe7b5b",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/library/all/tailwind",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tailwind.6772ec6.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.704582"
+    },
+    {
+      "id": "06bd82bf8946",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/library/all/webflow",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/webflow.4608bc7.svg",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.704588"
+    },
+    {
+      "id": "203319da9d39",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/library/all/figma",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/figma.df85d26.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.704594"
+    },
+    {
+      "id": "6defb231c544",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/templates",
+      "title": "Landing Page Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/template-gradient.74fe996.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.704599"
+    },
+    {
+      "id": "da1b3e712e2d",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/store/templates",
+      "title": "Pro Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/pro-gradient.17607e2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.704607"
+    },
+    {
+      "id": "7a0ec2519f1d",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/blog",
+      "title": "Blog",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/blog-gradient.ed71bde.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.704612"
+    },
+    {
+      "id": "46dc6015019b",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/learn/tips",
+      "title": "Optimization Tips",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tip-gradient.faaf8f2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.704617"
+    },
+    {
+      "id": "c7fd47bc3357",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/blog/the-best-landing-page-builder-tools",
+      "title": "Tool Reviews",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/review-gradient.fdd5c45.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.704623"
+    },
+    {
+      "id": "8a99ec57f277",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/logos-by-larkef",
+      "title": "Free Logos",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/logo-gradient.eae3168.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.704628"
+    },
+    {
+      "id": "189edceac357",
+      "source": "landingfolio",
+      "category": "hero",
+      "url": "https://www.landingfolio.com/tools/mockup-generator",
+      "title": "Mockup Generator",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/mockup-gradient.711ff0b.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:48.704632"
+    },
+    {
+      "id": "565a3926bf70",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/components",
+      "title": "Section & Component Examples",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947175"
+    },
+    {
+      "id": "b9bf84a0b5c7",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/library",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947189"
+    },
+    {
+      "id": "67817950586a",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/library/all/tailwind",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tailwind.6772ec6.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947193"
+    },
+    {
+      "id": "b2eefeeb2cd0",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/library/all/webflow",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/webflow.4608bc7.svg",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947197"
+    },
+    {
+      "id": "eb0d2738ef16",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/library/all/figma",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/figma.df85d26.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947200"
+    },
+    {
+      "id": "2fae62d3f6d2",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/templates",
+      "title": "Landing Page Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/template-gradient.74fe996.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947205"
+    },
+    {
+      "id": "b9f836ed9389",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/store/templates",
+      "title": "Pro Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/pro-gradient.17607e2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947208"
+    },
+    {
+      "id": "54d37abca9ac",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/blog",
+      "title": "Blog",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/blog-gradient.ed71bde.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947212"
+    },
+    {
+      "id": "76def5cce7e7",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/learn/tips",
+      "title": "Optimization Tips",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tip-gradient.faaf8f2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947215"
+    },
+    {
+      "id": "86bfaeb13aa6",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/blog/the-best-landing-page-builder-tools",
+      "title": "Tool Reviews",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/review-gradient.fdd5c45.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947219"
+    },
+    {
+      "id": "c8aa15a9992b",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/logos-by-larkef",
+      "title": "Free Logos",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/logo-gradient.eae3168.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947222"
+    },
+    {
+      "id": "180b0aa7c762",
+      "source": "landingfolio",
+      "category": "navigation",
+      "url": "https://www.landingfolio.com/tools/mockup-generator",
+      "title": "Mockup Generator",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/mockup-gradient.711ff0b.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:48:56.947226"
+    },
+    {
+      "id": "13921439f6ff",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/components",
+      "title": "Section & Component Examples",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107758"
+    },
+    {
+      "id": "0b5d6b23d698",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/library",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107774"
+    },
+    {
+      "id": "7dd42cd10c85",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/library/all/tailwind",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tailwind.6772ec6.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107780"
+    },
+    {
+      "id": "874062bd056b",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/library/all/webflow",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/webflow.4608bc7.svg",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107784"
+    },
+    {
+      "id": "c79c091867b4",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/library/all/figma",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/figma.df85d26.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107787"
+    },
+    {
+      "id": "eb9039c26212",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/templates",
+      "title": "Landing Page Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/template-gradient.74fe996.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107791"
+    },
+    {
+      "id": "4184f1337f9c",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/store/templates",
+      "title": "Pro Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/pro-gradient.17607e2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107795"
+    },
+    {
+      "id": "b226ea76b408",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/blog",
+      "title": "Blog",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/blog-gradient.ed71bde.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107799"
+    },
+    {
+      "id": "eb232991e8f3",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/learn/tips",
+      "title": "Optimization Tips",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tip-gradient.faaf8f2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107803"
+    },
+    {
+      "id": "ce44d0b2a81e",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/blog/the-best-landing-page-builder-tools",
+      "title": "Tool Reviews",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/review-gradient.fdd5c45.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107807"
+    },
+    {
+      "id": "9179a13ca4d4",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/logos-by-larkef",
+      "title": "Free Logos",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/logo-gradient.eae3168.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107811"
+    },
+    {
+      "id": "9f4529c5c8f4",
+      "source": "landingfolio",
+      "category": "features",
+      "url": "https://www.landingfolio.com/tools/mockup-generator",
+      "title": "Mockup Generator",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/mockup-gradient.711ff0b.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:05.107821"
+    },
+    {
+      "id": "7e2b0c2d9446",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/components",
+      "title": "Section & Component Examples",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238616"
+    },
+    {
+      "id": "f77541273382",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/library",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238633"
+    },
+    {
+      "id": "87e7b3d466bc",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/library/all/tailwind",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tailwind.6772ec6.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238637"
+    },
+    {
+      "id": "022a98251ac2",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/library/all/webflow",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/webflow.4608bc7.svg",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238642"
+    },
+    {
+      "id": "ce81448752a1",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/library/all/figma",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/figma.df85d26.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238645"
+    },
+    {
+      "id": "c790df55c5de",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/templates",
+      "title": "Landing Page Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/template-gradient.74fe996.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238648"
+    },
+    {
+      "id": "6d2e532d607d",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/store/templates",
+      "title": "Pro Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/pro-gradient.17607e2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238652"
+    },
+    {
+      "id": "cbaa2eb1d172",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/blog",
+      "title": "Blog",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/blog-gradient.ed71bde.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238655"
+    },
+    {
+      "id": "f2c09056787d",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/learn/tips",
+      "title": "Optimization Tips",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tip-gradient.faaf8f2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238659"
+    },
+    {
+      "id": "c270d8c2ea6c",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/blog/the-best-landing-page-builder-tools",
+      "title": "Tool Reviews",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/review-gradient.fdd5c45.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238662"
+    },
+    {
+      "id": "0152fad00a68",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/logos-by-larkef",
+      "title": "Free Logos",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/logo-gradient.eae3168.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238666"
+    },
+    {
+      "id": "40818d9184c2",
+      "source": "landingfolio",
+      "category": "pricing",
+      "url": "https://www.landingfolio.com/tools/mockup-generator",
+      "title": "Mockup Generator",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/mockup-gradient.711ff0b.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:13.238672"
+    },
+    {
+      "id": "43ba60be4a5d",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/components",
+      "title": "Section & Component Examples",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397609"
+    },
+    {
+      "id": "f2d5b64975c4",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/library",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397625"
+    },
+    {
+      "id": "fbc5c9265e71",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/library/all/tailwind",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tailwind.6772ec6.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397630"
+    },
+    {
+      "id": "58b473d4c842",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/library/all/webflow",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/webflow.4608bc7.svg",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397635"
+    },
+    {
+      "id": "7dad8bd6239f",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/library/all/figma",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/figma.df85d26.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397639"
+    },
+    {
+      "id": "58439661a378",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/templates",
+      "title": "Landing Page Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/template-gradient.74fe996.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397645"
+    },
+    {
+      "id": "7a3cb6528fcd",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/store/templates",
+      "title": "Pro Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/pro-gradient.17607e2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397656"
+    },
+    {
+      "id": "9f188ce12d58",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/blog",
+      "title": "Blog",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/blog-gradient.ed71bde.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397662"
+    },
+    {
+      "id": "93c40cf37539",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/learn/tips",
+      "title": "Optimization Tips",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tip-gradient.faaf8f2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397666"
+    },
+    {
+      "id": "b939661e890a",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/blog/the-best-landing-page-builder-tools",
+      "title": "Tool Reviews",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/review-gradient.fdd5c45.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397672"
+    },
+    {
+      "id": "b2feaacb41b8",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/logos-by-larkef",
+      "title": "Free Logos",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/logo-gradient.eae3168.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397677"
+    },
+    {
+      "id": "d81ef7f5b253",
+      "source": "landingfolio",
+      "category": "testimonials",
+      "url": "https://www.landingfolio.com/tools/mockup-generator",
+      "title": "Mockup Generator",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/mockup-gradient.711ff0b.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:21.397682"
+    },
+    {
+      "id": "722f136ffda5",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/components",
+      "title": "Section & Component Examples",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.550555"
+    },
+    {
+      "id": "eae09d47cfd5",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/library",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.550577"
+    },
+    {
+      "id": "e4489d4d1762",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/library/all/tailwind",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tailwind.6772ec6.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.551745"
+    },
+    {
+      "id": "03e096d5187d",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/library/all/webflow",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/webflow.4608bc7.svg",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.551781"
+    },
+    {
+      "id": "872abe43760c",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/library/all/figma",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/figma.df85d26.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.551786"
+    },
+    {
+      "id": "ff7091bd7985",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/templates",
+      "title": "Landing Page Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/template-gradient.74fe996.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.551799"
+    },
+    {
+      "id": "d7961594c939",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/store/templates",
+      "title": "Pro Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/pro-gradient.17607e2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.551804"
+    },
+    {
+      "id": "453dc4a38819",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/blog",
+      "title": "Blog",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/blog-gradient.ed71bde.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.551808"
+    },
+    {
+      "id": "31309499cc7e",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/learn/tips",
+      "title": "Optimization Tips",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tip-gradient.faaf8f2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.551812"
+    },
+    {
+      "id": "c1015f140ded",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/blog/the-best-landing-page-builder-tools",
+      "title": "Tool Reviews",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/review-gradient.fdd5c45.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.551816"
+    },
+    {
+      "id": "ad64427068fb",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/logos-by-larkef",
+      "title": "Free Logos",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/logo-gradient.eae3168.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.551820"
+    },
+    {
+      "id": "d16a49a6e824",
+      "source": "landingfolio",
+      "category": "cta",
+      "url": "https://www.landingfolio.com/tools/mockup-generator",
+      "title": "Mockup Generator",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/mockup-gradient.711ff0b.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:29.551824"
+    },
+    {
+      "id": "928857b81e16",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/components",
+      "title": "Section & Component Examples",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827285"
+    },
+    {
+      "id": "98b84baca7e1",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/library",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827298"
+    },
+    {
+      "id": "0b9220b965a1",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/library/all/tailwind",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tailwind.6772ec6.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827303"
+    },
+    {
+      "id": "881d3d13e6e5",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/library/all/webflow",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/webflow.4608bc7.svg",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827306"
+    },
+    {
+      "id": "827553f02df2",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/library/all/figma",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/figma.df85d26.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827312"
+    },
+    {
+      "id": "e36d491d07bd",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/templates",
+      "title": "Landing Page Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/template-gradient.74fe996.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827316"
+    },
+    {
+      "id": "8d6ab9ff94d2",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/store/templates",
+      "title": "Pro Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/pro-gradient.17607e2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827319"
+    },
+    {
+      "id": "7c0d00c2ac90",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/blog",
+      "title": "Blog",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/blog-gradient.ed71bde.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827322"
+    },
+    {
+      "id": "613d010f943d",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/learn/tips",
+      "title": "Optimization Tips",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tip-gradient.faaf8f2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827326"
+    },
+    {
+      "id": "511f6c0f3855",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/blog/the-best-landing-page-builder-tools",
+      "title": "Tool Reviews",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/review-gradient.fdd5c45.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827329"
+    },
+    {
+      "id": "f9fe99eb28ca",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/logos-by-larkef",
+      "title": "Free Logos",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/logo-gradient.eae3168.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827333"
+    },
+    {
+      "id": "3f3a4e4f44ba",
+      "source": "landingfolio",
+      "category": "footer",
+      "url": "https://www.landingfolio.com/tools/mockup-generator",
+      "title": "Mockup Generator",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/mockup-gradient.711ff0b.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:37.827336"
+    },
+    {
+      "id": "39fd8380d634",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/components",
+      "title": "Section & Component Examples",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.991944"
+    },
+    {
+      "id": "87d77e74519a",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/library",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/component-gradient.40d9638.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.991969"
+    },
+    {
+      "id": "cefbaf8ed2c0",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/library/all/tailwind",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tailwind.6772ec6.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.991978"
+    },
+    {
+      "id": "c83c48d4202d",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/library/all/webflow",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/webflow.4608bc7.svg",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.991986"
+    },
+    {
+      "id": "10b622b4ad5c",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/library/all/figma",
+      "title": "",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/figma.df85d26.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.991993"
+    },
+    {
+      "id": "0083765527e1",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/templates",
+      "title": "Landing Page Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/template-gradient.74fe996.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.992002"
+    },
+    {
+      "id": "68f16c051551",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/store/templates",
+      "title": "Pro Templates",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/pro-gradient.17607e2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.992009"
+    },
+    {
+      "id": "db989c3d7e30",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/blog",
+      "title": "Blog",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/blog-gradient.ed71bde.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.992016"
+    },
+    {
+      "id": "d5824871bac1",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/learn/tips",
+      "title": "Optimization Tips",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/tip-gradient.faaf8f2.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.992023"
+    },
+    {
+      "id": "ab99392521d5",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/blog/the-best-landing-page-builder-tools",
+      "title": "Tool Reviews",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/review-gradient.fdd5c45.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.992031"
+    },
+    {
+      "id": "db8bd2c0ba72",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/logos-by-larkef",
+      "title": "Free Logos",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/logo-gradient.eae3168.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.992038"
+    },
+    {
+      "id": "79c2756a184b",
+      "source": "landingfolio",
+      "category": "faq",
+      "url": "https://www.landingfolio.com/tools/mockup-generator",
+      "title": "Mockup Generator",
+      "thumbnail": "https://www.landingfolio.com/_nuxt/img/mockup-gradient.711ff0b.png",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:49:45.992045"
+    },
+    {
+      "id": "b94b00b4a4ec",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/locomotive-958",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293063"
+    },
+    {
+      "id": "467d0a8599e6",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/mike-matas-959",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293102"
+    },
+    {
+      "id": "b6057461ef99",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/evervault-customers-960",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293113"
+    },
+    {
+      "id": "d5ac455b51bf",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/stripe-sessions-961",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293120"
+    },
+    {
+      "id": "82ac17b4241e",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/mixpanel-962",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293128"
+    },
+    {
+      "id": "18ac60b81de2",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/traffic-productions-963",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293135"
+    },
+    {
+      "id": "32954942d99d",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/silencio-964",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293149"
+    },
+    {
+      "id": "936b13c635c8",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/haptic-965",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293158"
+    },
+    {
+      "id": "1a9dab052d79",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/herding-app-966",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293165"
+    },
+    {
+      "id": "2ef1bc4307b8",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/twingate-957",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293172"
+    },
+    {
+      "id": "dae3dfb79661",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/christopher-ireland-986",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293179"
+    },
+    {
+      "id": "f95e7932ef93",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/opal-camera-inc-987",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293193"
+    },
+    {
+      "id": "70b057c2ead8",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/atlas-988",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293202"
+    },
+    {
+      "id": "877d3819626a",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/lusion-989",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293208"
+    },
+    {
+      "id": "9cb2d6a600fd",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/pedro-duarte-990",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293215"
+    },
+    {
+      "id": "5d45be8a1f69",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/authkit-991",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293222"
+    },
+    {
+      "id": "3324becccc13",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/amie-992",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293229"
+    },
+    {
+      "id": "8a81a56db420",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/jp-967",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293236"
+    },
+    {
+      "id": "8c46015619a4",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/099-956",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293242"
+    },
+    {
+      "id": "23d95fc0636b",
+      "source": "godly",
+      "category": "inspiration",
+      "url": "https://godly.website/website/spring-summer-985",
+      "title": "",
+      "thumbnail": "",
+      "screenshot": null,
+      "collected_at": "2026-03-09T09:50:05.293273"
+    }
+  ],
+  "last_updated": "2026-03-09T09:57:57.736356",
+  "total_count": 116
+}

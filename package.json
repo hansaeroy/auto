@@ -1,0 +1,8 @@
+{
+  "name": "automation-research-root",
+  "version": "1.0.0",
+  "description": "Root delegator for automation projects",
+  "scripts": {
+    "start:all": "npm run start:all --prefix imweb-analyzer"
+  }
+}

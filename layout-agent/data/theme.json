@@ -1,0 +1,36 @@
+{
+  "theme_info": {
+    "id": "url_extracted",
+    "name": "추출된 커스텀 테마",
+    "source": "https://example-reference.com",
+    "extracted_at": "2026-03-09T09:40:24.976831",
+    "description": "다크 모드 기반의 네온 포인트가 들어간 모던 글래스모피즘 스타일입니다."
+  },
+  "tokens": {
+    "colors": {
+      "bg_main": "#0f172a",
+      "bg_panel": "rgba(30, 41, 59, 0.4)",
+      "text_primary": "#f8fafc",
+      "text_muted": "#94a3b8",
+      "primary": "#8b5cf6",
+      "secondary": "#0ea5e9",
+      "border": "rgba(255, 255, 255, 0.1)"
+    },
+    "typography": {
+      "heading_font": "'Outfit', sans-serif",
+      "body_font": "'Pretendard', sans-serif",
+      "base_size": "16px"
+    },
+    "spacing": {
+      "section_padding": "4rem 2rem",
+      "element_gap": "1.5rem"
+    },
+    "effects": {
+      "radius_button": "8px",
+      "radius_card": "16px",
+      "glass_blur": "16px",
+      "shadow_soft": "0 4px 30px rgba(0, 0, 0, 0.1)",
+      "shadow_glow": "0 0 20px rgba(139, 92, 246, 0.2)"
+    }
+  }
+}

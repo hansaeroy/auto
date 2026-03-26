@@ -1,0 +1,26 @@
+# Ignore everything by default
+/*
+
+# Allow specific folders
+!/imweb-analyzer/
+!/layout-agent/
+
+# Allow root configuration files (essential for Bing-eo-bu-jang's memory)
+!/AGENTS.md
+!/CLAUDE.md
+!/MEMORY.md
+!/SKILL.md
+!/gemini.md
+!/orchestration.md
+!/package.json
+!/실행하기.bat
+!/.gitignore
+
+# Ignore nested junk inside allowed folders
+**/__pycache__/
+**/.venv/
+**/.tmp/
+**/*.pyc
+**/.DS_Store
+node_modules/
+.env

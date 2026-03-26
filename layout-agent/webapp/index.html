@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>빙어부장 웹 레이아웃 디자인 에이전트 🐟</title>
+  <!-- 구글 폰트 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Pretendard:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <!-- 앱 래퍼 -->
+  <div class="app-container">
+
+    <!-- 사이드바 네비게이션 -->
+    <nav class="sidebar glass-panel">
+      <div class="brand">
+        <span class="emoji">🐟</span>
+        <h1>빙어부장<br><span class="highlight">디자인 AI</span></h1>
+      </div>
+
+      <ul class="nav-links">
+        <li>
+          <button class="nav-btn active" data-target="library">
+            <span class="icon">🖼️</span> 레이아웃 도서관
+          </button>
+        </li>
+        <li>
+          <button class="nav-btn" data-target="generator">
+            <span class="icon">✨</span> 스크린샷 ➡️ 코드
+          </button>
+        </li>
+        <li>
+          <button class="nav-btn" data-target="theme">
+            <span class="icon">🎨</span> 톤앤매너 설정
+          </button>
+        </li>
+        <li>
+          <button class="nav-btn" data-target="agent">
+            <span class="icon">🤖</span> 자동수집 현황
+          </button>
+        </li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <div class="status-indicator online"></div>
+        <p>에이전트 연결됨</p>
+      </div>
+    </nav>
+
+    <!-- 메인 콘텐츠 영역 -->
+    <main class="main-content">
+
+      <!-- 앱 헤더 -->
+      <header class="top-header glass-panel">
+        <div class="header-search">
+          <span class="icon">🔍</span>
+          <input type="text" placeholder="NotebookLM을 통해 필요 레이아웃 검색... (예: SaaS 히어로 섹션)">
+          <button class="search-btn">검색</button>
+        </div>
+        <div class="header-actions">
+          <button class="icon-btn">🔔</button>
+          <div class="user-avatar">😎</div>
+        </div>
+      </header>
+
+      <!-- 뷰 컨테이너 -->
+      <div class="views">
+
+        <!-- 1. 라이브러리 뷰 -->
+        <section id="library" class="view active fade-in">
+          <div class="view-header">
+            <h2>레이아웃 도서관</h2>
+            <p>에이전트가 전세계 웹에서 엄선한 잘 만든 섹션 모음입니다.</p>
+
+            <div class="filter-chips">
+              <button class="chip active" data-category="all">전체</button>
+              <button class="chip" data-category="hero">히어로(Hero)</button>
+              <button class="chip" data-category="features">기능(Features)</button>
+              <button class="chip" data-category="pricing">가격(Pricing)</button>
+              <button class="chip" data-category="footer">푸터(Footer)</button>
+            </div>
+          </div>
+
+          <div class="grid-gallery" id="layout-gallery">
+            <!-- 스크립트로 아이템 생성 -->
+          </div>
+        </section>
+
+        <!-- 2. 생성기 뷰 -->
+        <section id="generator" class="view hidden">
+          <div class="view-header">
+            <h2>이미지를 코드로 변환 ✨</h2>
+            <p>마음에 드는 레이아웃 스크린샷을 올리면 반짝! Antigravity가 코드로 짜드립니다.</p>
+          </div>
+
+          <div class="split-layout">
+            <!-- 좌측: 업로드 -->
+            <div class="panel glass-panel upload-panel">
+              <div class="upload-zone" id="drop-zone">
+                <div class="upload-icon">📸</div>
+                <h3>스크린샷 업로드</h3>
+                <p>드래그 앤 드롭 또는 클릭하여 파일 선택</p>
+                <input type="file" id="file-input" hidden accept="image/*">
+                <button class="primary-btn mt-4" onclick="document.getElementById('file-input').click()">파일 선택</button>
+              </div>
+
+              <div class="prompt-section mt-4 hidden" id="prompt-section">
+                <h4>변환 프롬프트</h4>
+                <textarea placeholder="예: 이 디자인을 바탕으로 Tailwind 대신 Vanilla CSS로 깔끔하게 구성해 줘. 반응형 필수!"></textarea>
+                <button class="primary-btn w-full mt-2 generate-btn">🚀 코드 변환 시작!</button>
+              </div>
+            </div>
+
+            <!-- 우측: 결과 -->
+            <div class="panel glass-panel code-panel">
+              <div class="panel-header">
+                <h3>생성된 코드 (HTML/CSS)</h3>
+                <div class="actions">
+                  <button class="icon-text-btn"><span class="icon">📋</span> 복사</button>
+                  <button class="icon-text-btn"><span class="icon">💾</span> 다운로드</button>
+                </div>
+              </div>
+              <div class="code-editor-placeholder">
+                <div class="empty-state">
+                  <span class="emoji pulse">⏳</span>
+                  <p>이미지를 업로드하고 변환을 시작하세요.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. 테마(톤앤매너) 뷰 -->
+        <section id="theme" class="view hidden">
+          <div class="view-header">
+            <h2>🎨 톤앤매너 통일소</h2>
+            <p>대표님이 좋아하는 디자인 래퍼런스를 분석해 톤앤매너 토큰을 뽑아내고 코드 생성 시 일괄 적용합니다.</p>
+          </div>
+
+          <div class="split-layout" style="height: calc(100vh - 280px)">
+            <!-- 좌측: 분석 요청 -->
+            <div class="panel glass-panel">
+              <h3>디자인 분석(추출) 요청</h3>
+              <p class="mb-4" style="color:var(--text-muted); font-size:0.9rem">참고할 멋진 웹사이트 URL이나 스크린샷을 넣어주세요. 빙어 에이전트가
+                디자인 토큰을 추출해줍니다.</p>
+
+              <div class="search-box mb-4">
+                <input type="text" id="ref-url-input" class="w-full p-2 rounded"
+                  style="background:rgba(0,0,0,0.3); border:1px solid rgba(255,255,255,0.1); color:white"
+                  placeholder="예: https://linear.app">
+              </div>
+
+              <button id="extract-btn" class="primary-btn w-full">🚀 래퍼런스 분석 시작</button>
+
+              <div id="extracting-status" class="hidden mt-6 text-center">
+                <span class="emoji pulse" style="font-size:3rem">🤖</span>
+                <p class="mt-2 text-gradient">AI가 디자인 파운데이션을 뜯어보고 있습니다...</p>
+              </div>
+            </div>
+
+            <!-- 우측: 추출된 토큰 결과 -->
+            <div class="panel glass-panel overflow-y-auto">
+              <h3>💡 추출된 디자인 팔레트 (theme.json)</h3>
+
+              <div id="theme-result-area" class="mt-4 hidden">
+                <!-- 메인 컬러 팔레트 렌더링 영역 -->
+                <div class="theme-card glass-panel w-full max-w-none mb-4">
+                  <h4 id="theme-name" class="mb-2">추출된 테마 이름</h4>
+                  <p id="theme-desc" style="color:var(--text-muted); font-size:0.85rem; margin-bottom:1rem;"></p>
+
+                  <div class="color-palette" id="theme-colors"></div>
+                </div>
+
+                <div class="grid" style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+                  <div class="glass-panel p-4 rounded">
+                    <h4 style="font-size:0.9rem; color:var(--accent-secondary)">타이포그래피</h4>
+                    <div id="theme-typo"
+                      style="font-size:0.8rem; font-family:monospace; margin-top:0.5rem; color:white"></div>
+                  </div>
+                  <div class="glass-panel p-4 rounded">
+                    <h4 style="font-size:0.9rem; color:var(--accent-secondary)">효과 및 둥글기</h4>
+                    <div id="theme-effects"
+                      style="font-size:0.8rem; font-family:monospace; margin-top:0.5rem; color:white"></div>
+                  </div>
+                </div>
+
+              </div>
+
+              <div id="theme-empty-state" class="empty-state mt-8">
+                <span class="emoji">🎨</span>
+                <p>아직 추출된 톤앤매너가 없습니다.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. 에이전트 현황 뷰 -->
+        <section id="agent" class="view hidden">
+          <div class="view-header">
+            <h2>🤖 자동 수집 현황</h2>
+            <p>우리의 부지런한 수집 에이전트의 현황판입니다.</p>
+          </div>
+
+          <div class="stat-cards">
+            <div class="stat-card glass-panel">
+              <h4>누적 수집량</h4>
+              <div class="number">1,248<span class="unit">개</span></div>
+            </div>
+            <div class="stat-card glass-panel">
+              <h4>최근 수집</h4>
+              <div class="number">42<span class="unit">건 (2시간 전)</span></div>
+            </div>
+            <div class="stat-card glass-panel">
+              <h4>노트북LM 연동 상태</h4>
+              <div class="status-badge success">동기화 완료</div>
+            </div>
+          </div>
+
+          <div class="glass-panel mt-6 p-6">
+            <div class="flex-between mb-4">
+              <h3>에이전트 제어판</h3>
+              <button id="collect-btn" class="secondary-btn">수동 크롤링 실행 🚀</button>
+            </div>
+            <div id="agent-console" class="console-box">
+              <p>[2026-03-09 10:24:01] 스케줄러 대기 중...</p>
+              <p>[2026-03-09 09:00:00] 크롤링 배치 완료 (Unsection, Godly)</p>
+              <p>[2026-03-09 08:55:12] NotebookLM 소스 5건 추가 중...</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
